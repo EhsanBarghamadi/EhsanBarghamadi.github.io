@@ -1283,6 +1283,15 @@ ol {
   text-underline-offset: 3px;
 }
 
+/* Once the page is scrolled to the end, the fixed back-to-top button sits where the footer
+   text is on narrower screens, so the footer gets room below its text. Detail pages have
+   no such button and keep the normal footer. */
+@media (max-width: 1360px) {
+  body:has(.to-top) .site-footer {
+    padding-bottom: 84px;
+  }
+}
+
 /* ------------------------------------------------------------ Responsive */
 
 @media (max-width: 1080px) {
